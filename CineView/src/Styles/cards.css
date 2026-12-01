@@ -1,0 +1,87 @@
+.movie-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 20px;
+}
+
+.movie-card {
+  overflow: hidden;
+  border: 1px solid var(--borda);
+  border-radius: 8px;
+  background: #fff;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.movie-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(15, 61, 46, 0.18);
+}
+
+.movie-link {
+  display: block;
+  color: inherit;
+
+  img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 2 / 3;
+    object-fit: cover;
+    background: var(--verde-claro);
+  }
+}
+
+.movie-card-info {
+  padding: 10px 12px 12px;
+
+  h3 {
+    margin: 0 0 4px;
+    font-size: 15px;
+    line-height: 1.3;
+  }
+
+  span {
+    color: var(--texto-suave);
+    font-size: 13px;
+  }
+}
+
+/* Primeiro filme da página Destaques em destaque (largura total) */
+.featured-page .movie-card:first-child {
+  grid-column: 1 / -1;
+  border-color: var(--verde-escuro);
+  background: var(--verde-escuro);
+  color: #fff;
+
+  .movie-link {
+    display: flex;
+    flex-wrap: wrap;
+  }
+
+  img {
+    width: 220px;
+  }
+
+  .movie-card-info {
+    align-self: center;
+    padding: 24px 32px;
+  }
+
+  .movie-card-info::before {
+    content: "Em destaque";
+    display: block;
+    margin-bottom: 8px;
+    color: #8fd1ae;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+  }
+
+  h3 {
+    font-size: 28px;
+  }
+
+  span {
+    color: #cfe3d8;
+  }
+}

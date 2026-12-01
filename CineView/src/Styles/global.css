@@ -1,0 +1,69 @@
+:root {
+  --verde-escuro: #0f3d2e;
+  --verde: #1f6f4f;
+  --verde-claro: #e6f0ea;
+  --fundo: #f3f6f4;
+  --texto: #16211c;
+  --texto-suave: #5b6b64;
+  --borda: #dbe3de;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  background: var(--fundo);
+  color: var(--texto);
+}
+
+a {
+  color: var(--verde);
+  text-decoration: none;
+}
+
+:focus-visible {
+  outline: 2px solid var(--verde);
+  outline-offset: 2px;
+}
+
+main,
+.movie-details {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px 16px;
+}
+
+h2 {
+  margin: 24px 0 16px;
+  font-size: 22px;
+}
+
+.status-massage,
+.status-message {
+  padding: 48px 0;
+  text-align: center;
+  color: var(--texto-suave);
+}
+
+footer {
+  padding: 24px 16px;
+  background: var(--verde-escuro);
+  color: #cfe3d8;
+  font-size: 14px;
+  text-align: center;
+
+  p {
+    margin: 4px 0;
+  }
+
+  a {
+    color: #fff;
+  }
+
+  a:hover {
+    text-decoration: underline;
+  }
+}
